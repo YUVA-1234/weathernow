@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherNow: City Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>WeatherNow</h1>
+      <p class="tagline">City weather at a glance</p>
+    </header>
+
+    <form class="search-form" role="search">
+      <label for="city-input" class="search-label">Search city</label>
+      <div class="search-row">
+        <input id="city-input" class="search-input" type="text" name="city" placeholder="e.g. Visakhapatnam" aria-label="City name">
+        <button class="search-btn" type="submit">Search</button>
+      </div>
+    </form>
+
+    <section class="current-weather" aria-labelledby="current-heading">
+      <h2 id="current-heading" class="section-title">Current Weather</h2>
+      <div class="current-card">
+        <div class="current-main">
+          <p class="city-name">Visakhapatnam, IN</p>
+          <p class="current-temp">29°C</p>
+          <p class="conditions">Partly Cloudy</p>
+        </div>
+        <div class="current-icon" aria-hidden="true">⛅</div>
+        <ul class="current-details">
+          <li><span class="detail-label">Wind</span><span class="detail-value">14 km/h</span></li>
+          <li><span class="detail-label">Humidity</span><span class="detail-value">72%</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="forecast" aria-labelledby="forecast-heading">
+      <h2 id="forecast-heading" class="section-title">7-Day Forecast</h2>
+      <div class="forecast-row">
+        <article class="forecast-card"><h3 class="day">Mon</h3><span class="icon" aria-hidden="true">☀️</span><p class="temps"><span class="max">32°</span><span class="min">25°</span></p></article>
+        <article class="forecast-card"><h3 class="day">Tue</h3><span class="icon" aria-hidden="true">⛅</span><p class="temps"><span class="max">31°</span><span class="min">25°</span></p></article>
+        <article class="forecast-card"><h3 class="day">Wed</h3><span class="icon" aria-hidden="true">☁️</span><p class="temps"><span class="max">30°</span><span class="min">24°</span></p></article>
+        <article class="forecast-card"><h3 class="day">Thu</h3><span class="icon" aria-hidden="true">🌧️</span><p class="temps"><span class="max">28°</span><span class="min">24°</span></p></article>
+        <article class="forecast-card"><h3 class="day">Fri</h3><span class="icon" aria-hidden="true">🌧️</span><p class="temps"><span class="max">27°</span><span class="min">23°</span></p></article>
+        <article class="forecast-card"><h3 class="day">Sat</h3><span class="icon" aria-hidden="true">⛅</span><p class="temps"><span class="max">30°</span><span class="min">24°</span></p></article>
+        <article class="forecast-card"><h3 class="day">Sun</h3><span class="icon" aria-hidden="true">☀️</span><p class="temps"><span class="max">33°</span><span class="min">26°</span></p></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
