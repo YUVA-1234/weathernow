@@ -16,3 +16,9 @@ Open `index.html` in a browser.
 
 ## Next
 Fetch real data with JavaScript and a weather API.
+## Week 2
+- Dashboard is now rendered with JavaScript from a `sampleWeather` object
+- Forecast cards are created by `renderForecast()`, not written in HTML
+- °C/°F toggle (temperatures stored in Celsius, converted when rendering)
+- Search form rejects empty input and shows the typed city name
+- Background colour changes with the current weather condition
