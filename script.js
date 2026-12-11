@@ -49,7 +49,7 @@ function getWeatherEmoji(code) {
     "sunny": "☀️",
     "partly cloudy": "⛅",
     "cloudy": "☁️",
-    "foggy": "🌫️",
+    "foggy": "🌁",
     "rain": "🌧️",
     "snow": "❄️",
     "thunderstorm": "⛈️"
