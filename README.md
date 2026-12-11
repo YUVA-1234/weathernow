@@ -22,3 +22,12 @@ Fetch real data with JavaScript and a weather API.
 - °C/°F toggle (temperatures stored in Celsius, converted when rendering)
 - Search form rejects empty input and shows the typed city name
 - Background colour changes with the current weather condition
+
+## Week 3
+- Live weather from the free Open-Meteo API (no API key needed)
+- Two chained calls: city name to coordinates (geocoding), then coordinates to weather
+- Loading message, "City not found" message and a friendly network error message
+- Search button is disabled while loading
+- API response is mapped to the same data shape the Week 2 render functions use
+- °C/°F toggle still works with live data
+- Stretch goal: "Use my location" button with `navigator.geolocation`
